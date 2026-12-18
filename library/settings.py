@@ -50,7 +50,7 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
-
+CORS_ALLOW_ALL_ORIGINS = True  # par exemple juste après MIDDLEWARE
 ROOT_URLCONF = 'library.urls'
 
 TEMPLATES = [
